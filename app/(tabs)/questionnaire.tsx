@@ -126,7 +126,7 @@ export default function QuestionnaireScreen() {
         setSelectedAnswer(newAnswers[currentQuestion + 1]);
       } else {
         // Navigate to results screen
-        router.push('/questionnaire-results');
+        router.push('/(tabs)/questionnaire-results');
       }
     }
   };

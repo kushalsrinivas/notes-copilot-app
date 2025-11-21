@@ -51,7 +51,7 @@ export default function SessionOverviewScreen() {
           <Text style={styles.cardPreview} numberOfLines={3}>
             Newton's Third Law states that for every action, there is an equal and opposite reaction. This fundamental principle explains how forces work in pairs...
           </Text>
-          <TouchableOpacity onPress={() => router.push('/notes-full')}>
+          <TouchableOpacity onPress={() => router.push('/(tabs)/notes-full')}>
             <Text style={styles.cardLink}>View full notes →</Text>
           </TouchableOpacity>
         </View>
@@ -65,7 +65,7 @@ export default function SessionOverviewScreen() {
             <Text style={styles.bulletItem}>• Forces act on different objects</Text>
             <Text style={styles.bulletItem}>• Applications in rocket propulsion</Text>
           </View>
-          <TouchableOpacity onPress={() => router.push('/key-points-full')}>
+          <TouchableOpacity onPress={() => router.push('/(tabs)/key-points-full')}>
             <Text style={styles.cardLink}>View key points →</Text>
           </TouchableOpacity>
         </View>
@@ -76,7 +76,7 @@ export default function SessionOverviewScreen() {
           <Text style={styles.cardPreview} numberOfLines={3}>
             This lecture covered Newton's Third Law of Motion and its practical applications. We explored how action-reaction pairs work...
           </Text>
-          <TouchableOpacity onPress={() => router.push('/summary-full')}>
+          <TouchableOpacity onPress={() => router.push('/(tabs)/summary-full')}>
             <Text style={styles.cardLink}>Read summary →</Text>
           </TouchableOpacity>
         </View>
@@ -90,7 +90,7 @@ export default function SessionOverviewScreen() {
           <Text style={styles.transcriptSnippet}>
             [00:13] The teacher explains Newton's third law...
           </Text>
-          <TouchableOpacity onPress={() => router.push('/transcript-full')}>
+          <TouchableOpacity onPress={() => router.push('/(tabs)/transcript-full')}>
             <Text style={styles.cardLink}>Open transcript →</Text>
           </TouchableOpacity>
         </View>
@@ -103,7 +103,7 @@ export default function SessionOverviewScreen() {
           </Text>
           <TouchableOpacity
             style={styles.questionnaireButton}
-            onPress={() => router.push('/questionnaire-start')}
+            onPress={() => router.push('/(tabs)/questionnaire-start')}
           >
             <Text style={styles.questionnaireButtonText}>Start Questionnaire</Text>
           </TouchableOpacity>

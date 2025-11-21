@@ -33,7 +33,7 @@ export default function ProcessingScreen() {
 
     // Simulate processing completion after 3 seconds
     const timer = setTimeout(() => {
-      router.replace('/session-overview');
+      router.replace('/(tabs)/session-overview');
     }, 3000);
 
     return () => clearTimeout(timer);

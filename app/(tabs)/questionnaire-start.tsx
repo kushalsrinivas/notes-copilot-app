@@ -17,7 +17,7 @@ export default function QuestionnaireStartScreen() {
   };
 
   const handleStart = () => {
-    router.push('/questionnaire');
+    router.push('/(tabs)/questionnaire');
   };
 
   return (

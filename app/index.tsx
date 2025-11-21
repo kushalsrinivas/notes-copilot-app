@@ -25,7 +25,7 @@ export default function OnboardingScreen() {
   }, []);
 
   const handleGetStarted = () => {
-    router.push('/home');
+    router.push('/(tabs)/home');
   };
 
   return (

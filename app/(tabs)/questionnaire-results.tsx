@@ -19,11 +19,11 @@ export default function QuestionnaireResultsScreen() {
   const percentage = Math.round((score / totalQuestions) * 100);
 
   const handleRetry = () => {
-    router.replace('/questionnaire');
+    router.replace('/(tabs)/questionnaire');
   };
 
   const handleReturnToSession = () => {
-    router.push('/session-overview');
+    router.push('/(tabs)/session-overview');
   };
 
   return (

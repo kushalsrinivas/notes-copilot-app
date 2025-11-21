@@ -7,19 +7,19 @@ export default function RootLayout() {
     <>
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="index" />
-        <Stack.Screen name="home" />
-        <Stack.Screen name="recording" />
-        <Stack.Screen name="post-recording" />
-        <Stack.Screen name="processing" />
-        <Stack.Screen name="session-overview" />
-        <Stack.Screen name="notes-full" />
-        <Stack.Screen name="key-points-full" />
-        <Stack.Screen name="summary-full" />
-        <Stack.Screen name="transcript-full" />
-        <Stack.Screen name="questionnaire-start" />
-        <Stack.Screen name="questionnaire" />
-        <Stack.Screen name="questionnaire-results" />
-        <Stack.Screen name="settings" />
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen 
+          name="recording" 
+          options={{ presentation: 'fullScreenModal' }}
+        />
+        <Stack.Screen 
+          name="post-recording"
+          options={{ presentation: 'modal' }}
+        />
+        <Stack.Screen 
+          name="processing"
+          options={{ presentation: 'modal' }}
+        />
       </Stack>
       <StatusBar style="dark" />
     </>
